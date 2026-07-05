@@ -16,7 +16,7 @@ const Update = () => {
     useEffect(() => {
         const get = async () => {
             try {
-                const response = await axios.get(`http://localhost:8000/api/task/${id}`,
+                const response = await axios.get(`http://task-manager-production-80a9.up.railway.app/api/task/${id}`,
                     {
                         headers: {
                             Authorization: `Bearer ${token}`
@@ -38,7 +38,7 @@ const Update = () => {
     }, [id])
     const put = async () => {
         try {
-            const response = await axios.put(`http://localhost:8000/api/task/${id}`, {
+            const response = await axios.put(`http://task-manager-production-80a9.up.railway.app/api/task/${id}`, {
                 title,
                 description,
                 status,

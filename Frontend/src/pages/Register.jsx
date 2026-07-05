@@ -15,7 +15,7 @@ const Register=()=>
     {
          e.preventDefault();
         try {
-            const response=await axios.post("http://localhost:8000/api/auth/register",
+            const response=await axios.post("http://task-manager-production-80a9.up.railway.app/api/auth/register",
                 {
                     name,
                     email,

@@ -10,7 +10,7 @@ const Dashboard=()=>{
        
         const dash=async()=>{
           try{
-            const response=await axios.get('http://localhost:8000/api/task',
+            const response=await axios.get('http://task-manager-production-80a9.up.railway.app/api/task',
                 {
                     headers:{
                         Authorization:`Bearer ${token}`
@@ -35,7 +35,7 @@ const Dashboard=()=>{
     } ,[token])
     const del=async(id)=>{
         try{
-           const response=await axios.delete(`http://localhost:8000/api/task/${id}`,{
+           const response=await axios.delete(`http://task-manager-production-80a9.up.railway.app/api/task/${id}`,{
             headers:{
                 Authorization:`Bearer ${token}`
                 }
